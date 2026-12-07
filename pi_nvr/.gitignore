@@ -1,0 +1,25 @@
+# Binaries / packages
+cloudflared-linux-arm64
+cloudflared-windows*
+tailscale_arm64.tgz
+*.tgz
+*.deb
+
+# Runtime / secrets
+*.log
+.env
+.env.*
+remote_url*.txt
+camera.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+Thumbs.db
+Desktop.ini

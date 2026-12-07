@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Local runtime / outputs
+data/
+*.mp4
+*.mkv
+*.avi
+
+# Heavy model weights (keep README under models/)
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# IDE / OS
+.idea/
+.vscode/
+.cursor/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Pi NVR binaries / runtime
+pi_nvr/cloudflared-linux-arm64
+pi_nvr/cloudflared-windows*
+pi_nvr/tailscale_arm64.tgz
+pi_nvr/*.tgz
+pi_nvr/*.log
+pi_nvr/remote_url*.txt
+pi_nvr/camera.env
+
+# Logs / secrets
+*.log
+*.pem
+*.key
+credentials*
+secrets*

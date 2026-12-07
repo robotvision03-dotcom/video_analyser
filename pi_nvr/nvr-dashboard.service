@@ -1,0 +1,18 @@
+[Unit]
+Description=Raspberry Pi NVR Web Dashboard
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=/mnt/nvr
+
+[Service]
+Type=simple
+User=omid
+Group=omid
+WorkingDirectory=/opt/nvr
+ExecStart=/home/omid/yolo-pose/venv/bin/python /opt/nvr/app.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

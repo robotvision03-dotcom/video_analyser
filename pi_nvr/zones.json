@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "enabled": true,
+  "mode": "motion",
+  "points": [],
+  "persist_frames": 3,
+  "stop_idle_seconds": 8,
+  "min_area_ratio": 0.0015,
+  "max_area_ratio": 0.4,
+  "learning_rate": 0.002,
+  "diff_threshold": 18,
+  "global_luma_limit": 12.0
+}
